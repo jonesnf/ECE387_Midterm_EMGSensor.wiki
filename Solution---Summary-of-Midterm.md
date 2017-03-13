@@ -1,0 +1,1 @@
+This is the summary of my solution to the problem.  This midterm project serves as a stepping stone for the final project of implementing a prototype.
