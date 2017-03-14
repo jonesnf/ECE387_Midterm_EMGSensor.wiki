@@ -1,12 +1,12 @@
 #Overview
- - Attempted Problem
- - Project Description
+ - [Problem](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Problem)
+ - [Project Description](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Project-Description)
 
 ##Implementation
- - Demo
- - Code 
- - Challenges
+ - [Demo](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Demo)
+ - [Code](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Code) 
+ - [Challenges](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Challenges)
 
 ###Moving Forward
- - Future Work
+ - [Future Work](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Future-Work)
  - Final Project
