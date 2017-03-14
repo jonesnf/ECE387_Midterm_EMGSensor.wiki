@@ -1,1 +1,1 @@
-https://github.com/jonesnf/ECE387_Midterm_EMGSensor
+https://github.com/jonesnf/ECE387_Midterm_EMGSensor/blob/master/ECE387_midterm.ino
