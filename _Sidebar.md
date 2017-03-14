@@ -1,6 +1,7 @@
 # Overview
  - [Problem](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Problem)
  - [Project Description](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Project-Description)
+ - [Technical Details]
 
 # Implementation
  - [Demo](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Demo)
