@@ -5,7 +5,7 @@
 
 # Implementation
  - [Demo](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Demo)
- - [Code](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/blob/master/ECE387_midterm.ino) 
+ - [Code](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Code) 
  - [Challenges](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Challenges)
 
 # Moving Forward
