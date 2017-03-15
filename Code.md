@@ -1,1 +1,1 @@
-  For a clearer look at my code, I will be breaking it into pieces in order to explain it as best I can.  Click [here](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Project-Description) for the full code.
+  For a clearer look at my code, I will be breaking it into pieces in order to explain it as best I can.  Click [here](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/blob/master/ECE387_MIDTERM_SM.ino) for the full code.
