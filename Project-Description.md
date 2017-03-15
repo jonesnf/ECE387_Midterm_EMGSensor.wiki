@@ -10,4 +10,6 @@ Putting these components together, my EMG sensor should input data into my ardui
 One of the key aspects of this project that I would like to discuss is my EMG Sensor by Advancer Technologies.  Although we won't explore in depth how EMG sensors work, it is a very interesting process that can be studied in detail [here](https://en.wikipedia.org/wiki/Electromyography) and [here](https://imotions.com/blog/electromyography-101/). 
 
    As an summary, all we need to know is how my EMG sensor, also known as a electromyography sensor, works and how to use it.  How it works? Essentially you are measuring the burst of electrical activity that propagates through your measured muscle and neighboring bones whenever you contract that muscle.  How to use it?  This chip has three Electrodes: two attached to the muscle you plan on measuring, and one attached to a bony part of your limb, serving as a reference point.  The chip is designed to return an analog signal that is "enveloped", in other words, process and amplified for increased accuracy.  
+
+  To see a demo of the prototype, please head over to: [Demo](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Demo)
  
