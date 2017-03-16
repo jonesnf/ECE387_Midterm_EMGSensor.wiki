@@ -3,7 +3,7 @@ Although this code is not that complex, I will be highlighting some fragments th
   >For a clearer look at my code, I will be breaking it into pieces in order to explain it as best I can.  Click [here](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/blob/master/ECE387_MIDTERM_SM.ino) for the full code.
 
 ### Interrupts 
-To start, I have never used interrupts with an arduino before, so I learned a lot about how to implement them.  I have given credit to my main man Nick Gammon in [this](http://www.gammon.com.au/interrupts) section, who provides a great introduction to interrupts with the arduino.
+To start, I have never used interrupts with an arduino before, so I learned a lot about how to implement them.  I have given credit to my main man Nick Gammon in [this](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Reference-Code) section, who provides a great introduction to interrupts with the arduino.
 
 There are three important sections to make this functionality work.  First:
 
