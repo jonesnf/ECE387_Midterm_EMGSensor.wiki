@@ -66,5 +66,7 @@ Next, if I turn off the sensor using the on-board switch, the arduino will obvio
             (resetTime >= resetInterval) ? STATE = ST_IDLE : ST_RST;
             break;
 
+That is all I wanted to highlight from my code to give the reader a better understanding.  Again the full code can be found [here](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/blob/master/ECE387_MIDTERM_SM.ino)
+
 
 [1] [Arduino datasheet](http://www.atmel.com/images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Complete.pdf)
