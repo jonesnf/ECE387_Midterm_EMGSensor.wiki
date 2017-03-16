@@ -5,7 +5,7 @@ While walkers, canes and wheelchairs are common forms of walking aids, they also
  - very expensive 
  - not lightweight, and use large or heavy frameworks
 
-  To bypass these, I look to explore the construction of a lightweight, high mobility, and low cost solution.  My plan of action can be found here: [Project Description](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Project-Description)  
+  To bypass these, I look to construct a lightweight, highly mobile, and low cost solution.  My plan of action can be found here: [Project Description](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Project-Description)  
 
 
 
