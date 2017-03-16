@@ -1,1 +1,45 @@
-  For a clearer look at my code, I will be breaking it into pieces in order to explain it as best I can.  Click [here](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/blob/master/ECE387_MIDTERM_SM.ino) for the full code.
+Although this code is not that complex, I will be highlighting some fragments that were very interesting to me.  
+
+  >For a clearer look at my code, I will be breaking it into pieces in order to explain it as best I can.  Click [here](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/blob/master/ECE387_MIDTERM_SM.ino) for the full code.
+
+### Interrupts 
+To start, I have never used interrupts with an arduino before, so I learned a lot about how to implement them.  I have given credit to my main man Nick Gammon in [this] section, who provides a great introduction to interrupts with the arduino.
+
+There are three important sections to make this functionality work.  First:
+
+      volatile int muscData;    
+      volatile boolean ADC_DONE;
+      volatile int oldVal;
+      volatile int newVal = 0;
+
+This creates volatile variables which are just variables that are stored in RAM and not just temporary registers.  The compiler recognizes this keyword and will read/write to this memory location.  This is especially useful when the value of the variable can be changed by something outside of my section of code (such as interrupts).
+Next up:
+
+       ADMUX = (0 << REFS1) | (1 << REFS0) | (aPIN & 0x07);                    
+        
+      ADCSRA |= (1 << ADSC) | (1 << ADIE);      
+
+What this code does is configure our registers within the arduino to utilize the ADC complete interrupts.  Though the ADC complete interrupt is not the normal interrupt selection, it proved more useful than the common external interrupts.  We shift 1's and 0's into our register using predefined values by arduino (REFS1, REFS0, ADSC, and ADIE).  The first write is to our ADMUX register that tells the arduino which reference point we will be using for our A/D transactions (REFS0).  I set REFS1 to 0 just as a double check procedure, however, this is not needed if you don't want to.  Next on the same register, we bitwise OR our reference choice with our pin selection aPIN which is defined by myself earlier in the code.  Finally, we write into the ADCSRA register, setting the ADSC (Start A/D conversion) and ADIE (A/D Complete Interrupt Enable) bits.  Again these can all be found in the arduino datasheet[1]
+
+Finally, my interrupt service routine (ISR):
+
+    ISR(ADC_vect){
+        byte low, high;
+
+        oldVal = newVal;
+
+         low = ADCL;                              
+         high = ADCH;                        
+         muscData = low | (high << 8);            
+
+         newVal = muscData;
+  
+         ADC_DONE = true;
+  
+     }
+
+
+
+
+
+[1] [Arduino datasheet](http://www.atmel.com/images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Complete.pdf)
