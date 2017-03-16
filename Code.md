@@ -50,7 +50,11 @@ The one thing I would like to highlight with this state machine is the Initializ
             (currentTime >= calibTime) ? STATE = ST_IDLE : ST_INIT;
             break;
 
+Next, if I turn off the sensor using the on-board switch, the arduino will obviously detect 0's through the analog pin.  Then once turned back on, the device sends high again for 3 seconds.  I decided to make use of this and implement a reset state that uses `millis()` once again to take note of when I reset the device, adds 3000 ms to that value, and waits until I have reached 3 seconds after reset.  This is shown in the following: 
 
+
+
+ 
 
 
 [1] [Arduino datasheet](http://www.atmel.com/images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Complete.pdf)
