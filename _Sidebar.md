@@ -10,4 +10,3 @@
 
 # Moving Forward
  - [Future Work](https://github.com/jonesnf/ECE387_Midterm_EMGSensor/wiki/Future-Work)
- - Final Project
