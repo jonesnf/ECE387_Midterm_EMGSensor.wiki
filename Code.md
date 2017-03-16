@@ -38,6 +38,17 @@ Finally, my interrupt service routine (ISR):
   
      }
 
+The important thing to takeaway here is the fact that we _must_ read from the lower register (ADCL), which holds the first 8 bits of our data,  before we read from the high register (ADCH), which holds the final two bits.  If we don't our data will not come in correctly or be erased.  
+
+### State Machine
+
+The one thing I would like to highlight with this state machine is the Initialization and Reset process that I setup with my EMG sensor.  One thing that happens upon turning on my sensor is that it goes through a period of 3 seconds of sending high values.  I accounted for this by waiting until `millis()` counted up to 3000 ms.  This is shown in my first state ST_INIT:
+
+
+       case ST_INIT:
+            currentTime = millis();
+            (currentTime >= calibTime) ? STATE = ST_IDLE : ST_INIT;
+            break;
 
 
 
